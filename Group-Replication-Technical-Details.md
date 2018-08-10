@@ -183,7 +183,7 @@ MySQL组复制是一个MySQL插件，它基于现有的MySQL复制基础，利�
 
 在组复制中内置了很多自动化功能。尽管如此，某些时候你可能想要了解幕后所发生的事情。这就是组复制的仪表(译注：即状态显示)和Performance Schema重要的原因。通过`performance_schema`表可以查询到系统的整个状态(包括视图、冲突统计和各种服务的状态)。
 
-复制协议的分布式特性，以及所有节点对决定达成一致，事务和元数据因此而保持同步这一事实，使得组的状态检查变得更简单。例如，你可以连接到组中的某节点上，通过select语句查询`performance_schema`中关于组复制的表，可以获取本地和全局信息。更多信息见[3.监控组复制](https://github.com/malongshuai/MySQL-Group-Replication/wiki/Monitoring-Group-Replication)。
+复制协议的分布式特性，以及所有节点对决定达成一致，事务和元数据因此而保持同步这一事实，使得组的状态检查变得更简单。例如，你可以连接到组中的某节点上，通过select语句查询`performance_schema`中关于组复制的表，可以获取本地和全局信息。更多信息见[监控组复制](https://github.com/malongshuai/MySQL-Group-Replication/wiki/Monitoring-Group-Replication)。
 
 ## 9.7 Group Replication Performance
 
