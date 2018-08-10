@@ -8,3 +8,5 @@
 - [7.组复制的要求和限制](Requirements-and-Limitations)
 - [8.组复制常见问题FAQ](Frequently-Asked-Questions)
 - [9.组复制技术的细节](Group-Replication-Technical-Details)
+
+**水平有限，如有错误，请指出**
