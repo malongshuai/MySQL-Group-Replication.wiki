@@ -1,3 +1,18 @@
+<!-- TOC -->
+
+- [1.Group Replication Background](#1group-replication-background)
+    - [1.1 Replication Technologies](#11-replication-technologies)
+        - [1.1.1 Primary-Secondary Replication](#111-primary-secondary-replication)
+        - [1.1.2 Group Replication](#112-group-replication)
+    - [1.2 Group Replication Use Cases](#12-group-replication-use-cases)
+        - [1.2.1 Examples of Use Case Scenarios](#121-examples-of-use-case-scenarios)
+    - [1.3 Group Replication Details](#13-group-replication-details)
+        - [1.3.1 Failure Detection](#131-failure-detection)
+        - [1.3.2 Group Membership](#132-group-membership)
+        - [1.3.3 Fault-tolerance](#133-fault-tolerance)
+
+<!-- /TOC -->
+
 # 1.Group Replication Background
 
 >组复制的背景
