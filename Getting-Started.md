@@ -52,7 +52,7 @@ data/s1, data/s2, data/s3 是已经初始化的数据目录，包含了mysql系�
 
 >配置组复制实例
 
-本节解释要使用组复制所需要进行的设置。关于组复制的限制，见[Section 17.7.2 “Group Replication Limitations”](https://dev.mysql.com/doc/refman/5.7/en/group-replication-limitations.html)。
+本节解释要使用组复制所需要进行的设置。关于组复制的限制，见[7.2 组复制的限制(局限性)](https://github.com/malongshuai/MySQL-Group-Replication/wiki/Requirements-and-Limitations#72-group-replication-limitations)。
 
 #### Group Replication Server Settings
 
@@ -90,7 +90,7 @@ log_bin=binlog
 binlog_format=ROW
 ```
 
-上面配置了server_id为1，并启用了基于全局事务ID(GTID)的复制类型，并指定使用表而非文件来存储复制相关的元数据。此外，还开启了基于行格式(row-based)的二进制日志，并禁用了二进制日志的事件checksum。更多关于组复制的限制，见[Section 17.7.1 “Group Replication Requirements”](https://dev.mysql.com/doc/refman/5.7/en/group-replication-requirements.html)。
+上面配置了server_id为1，并启用了基于全局事务ID(GTID)的复制类型，并指定使用表而非文件来存储复制相关的元数据。此外，还开启了基于行格式(row-based)的二进制日志，并禁用了二进制日志的事件checksum。更多关于组复制的限制，见[7.1 组复制的要求](https://github.com/malongshuai/MySQL-Group-Replication/wiki/Requirements-and-Limitations#71-group-replication-requirements)。
 
 #### Group Replication Settings
 
