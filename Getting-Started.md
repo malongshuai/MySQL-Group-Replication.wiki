@@ -1,3 +1,20 @@
+<!-- TOC -->
+
+- [2.组复制使用入门](#2getting-started)
+    - [2.1 部署单主模型的组复制](#21-deploying-group-replication-in-single-primary-mode)
+        - [2.1.1 部署MySQL实例](#211-deploying-instances-for-group-replication)
+        - [2.1.2 配置组复制实例](#212-configuring-an-instance-for-group-replication)
+            - [组复制节点的选项设置](#group-replication-server-settings)
+            - [复制框架](#replication-framework)
+            - [组复制相关的设置](#group-replication-settings)
+        - [2.1.3 用户凭证](#213-user-credentials)
+        - [2.1.4 登陆复制组](#214-launching-group-replication)
+        - [2.1.5 向组中加入新实例](#215-adding-instances-to-the-group)
+            - [加入第二个实例](#adding-a-second-instance)
+            - [向复制组中添加更多的实例](#adding-additional-instances)
+
+<!-- /TOC -->
+
 # 2.Getting Started
 
 >组复制使用入门
